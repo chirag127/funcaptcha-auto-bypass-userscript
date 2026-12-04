@@ -1,3 +1,5 @@
+> Maintained in [chirag127/funcaptcha-auto-bypass-userscript](https://github.com/chirag127/funcaptcha-auto-bypass-userscript). [Install](https://raw.githubusercontent.com/chirag127/funcaptcha-auto-bypass-userscript/main/funcaptcha-auto-bypass.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # funcaptcha-auto-bypass
 
 [⭐ Star this repo ⭐](https://github.com/chirag127/userscripts)

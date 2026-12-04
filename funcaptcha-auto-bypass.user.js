@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Arkose FunCaptcha Auto-Start
-// @namespace    https://github.com/chirag127/funcaptcha-auto-bypass-userscript
+// @namespace    https://github.com/chirag127/userscripts
 // @version      1.0.0
 // @description  Clicks through Arkose FunCaptcha's "Begin"/verify screens and fires the token change event. Image-rotation puzzles still need a human. ScriptCat switch, on by default, no solver API.
 // @author       chirag127
